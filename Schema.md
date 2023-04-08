@@ -3,13 +3,16 @@ Link: https://www.mockaroo.com/schemas/514071
 ```javascript
 {
   "id": {
-    "$oid": "6431ea99fc13ae09cf69e6f6"
+    "$oid": "6431eb12fc13ae012e69e59f"
   },
-  "username": "holsen0",
-  "password": "zEfohNdDe7YU",
+  "username": "bbradie2",
+  "password": "PSo0bn52jw",
   "studyForms": [
     {
       "formTitle": "CS Major with Math Minor",
+      "id": {
+        "$oid": "6431eb12fc13ae012e69e5a0"
+      },
       "sections": [
         {
           "sectionTitle": "CS Major",
@@ -22,7 +25,7 @@ Link: https://www.mockaroo.com/schemas/514071
           ]
         },
         {
-          "sectionTitle": "CS Major",
+          "sectionTitle": "Math Minor",
           "courses": [
             {
               "courseName": "CS 545",
